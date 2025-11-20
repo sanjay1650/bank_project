@@ -1,0 +1,44 @@
+# ====================================
+# Java Project .gitignore
+# ====================================
+
+# Ignore compiled output directories
+/bin/
+/out/
+/build/
+/target/
+
+# Ignore all .class files
+*.class
+
+# Ignore JDK accidentally added
+jdk*/
+oracleJdk-25/
+*/oracleJdk-25/
+
+# Ignore module files
+modules
+
+# Ignore logs and temp files
+*.log
+*.tmp
+*.cache
+
+# VS Code workspace settings
+.vscode/
+.history/
+
+# IntelliJ IDEA settings
+.idea/
+*.iml
+
+# MacOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+desktop.ini
+
+# Ignore environment files
+.env
+.env.local
